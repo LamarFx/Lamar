@@ -7,7 +7,8 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build: open `inde
 | Home page | `index.html` |
 | Project pages | `projects/` |
 | Colours, fonts and layout | `css/style.css` (colours are at the top) |
-| Menu, theme, contact form | `js/main.js` |
+| Menu, theme, motion, contact form | `js/main.js` |
+| 3D objects | `js/src/scene.js` (source) and `js/scene.js` (the copy the site loads) |
 | Photos, screenshots, illustrations | `assets/images/` |
 
 The header and footer are repeated in every page, so change them in all five files.
@@ -22,17 +23,11 @@ The header and footer are repeated in every page, so change them in all five fil
 
 **Add a project.** Copy a file in `projects/`, then copy one `<article class="project">` block in `index.html` and link it to the new file.
 
-## Contact form
+## Contact details and form
 
-The form opens the visitor's email app with their message filled in. It needs no account, but the visitor has to press send.
+The form opens WhatsApp or the visitor's email app with the message filled in, and they press send. No account is needed.
 
-To receive messages directly:
-
-1. Create a free form at https://formspree.io.
-2. In `index.html`, paste its address into `data-endpoint` on the contact form.
-3. Send yourself a test message from the live site.
-
-The button, confirmation and error messages change automatically.
+The WhatsApp number and email are at the top of `js/main.js`. They also appear as links in the HTML, so search every page for `233559673990` and `btctrader911` when you change them.
 
 ## Publish changes
 
@@ -44,6 +39,17 @@ The site is live at https://lamarfx.github.io/Lamar/, from the `main` branch of 
 
 If you move to your own domain, replace `https://lamarfx.github.io/Lamar/` in `index.html` and in each file in `projects/`.
 
-## Fonts
+## Change the 3D objects
 
-Bricolage Grotesque and Instrument Sans are used under the SIL Open Font License. The licences are in `assets/fonts/`.
+Edit `js/src/scene.js`, then rebuild the copy the site loads. This needs [Node.js](https://nodejs.org). From this folder:
+
+```
+npm install --no-save three esbuild
+npx esbuild js/src/scene.js --bundle --minify --format=iife --target=es2022 --outfile=js/scene.js
+```
+
+Do not upload the `node_modules` folder this creates. Nothing else on the site needs a build.
+
+## Credits
+
+Archivo is used under the SIL Open Font License (licence in `assets/fonts/`). Three.js is used under the MIT License.
