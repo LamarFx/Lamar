@@ -224,7 +224,7 @@ html:not(.js) .theme-toggle { display: none; }
 .contact-grid > div :focus-visible { outline-color: #fff; }
 .copy-button { border-color: #8FA3D0; }
 .copy-button:hover { background: #fff; border-color: #fff; color: #14274E; }
-html:not(.js) .copy-button { display: none; }
+html:not(.js) .copy-button, html:not(.js) .contact-form { display: none; }
 .copy-status { min-height: 1.6em; margin-top: .5rem; }
 .social { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .social a { display: inline-block; padding-block: .625rem; font-weight: 500; }
