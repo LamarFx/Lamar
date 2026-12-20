@@ -27,7 +27,7 @@ The header and footer are repeated in every page, so change them in all five fil
 
 The form opens WhatsApp or the visitor's email app with the message filled in, and they press send. No account is needed.
 
-The WhatsApp number and email are at the top of `js/main.js`. They also appear as links in the HTML, so search every page for `233559673990` and `btctrader911` when you change them.
+The WhatsApp number and email are at the top of `js/main.js`. They also appear as links in the HTML, so search every page for `233559673990` and `dataport2026` when you change them.
 
 ## Publish changes
 

@@ -3,7 +3,7 @@
 
   /* ---------- Your contact details (also update the links in the HTML) ---------- */
   const WHATSAPP = '233559673990'; // country code first, no + or leading 0
-  const EMAIL = 'btctrader911@gmail.com';
+  const EMAIL = 'dataport2026@gmail.com';
 
   const root = document.documentElement;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
