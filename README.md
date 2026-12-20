@@ -17,7 +17,7 @@ The header and footer are repeated in every page, so change them in all five fil
 
 **Add a project screenshot.** Put the image in `assets/images/` (about 1600 x 1000, WebP or JPG, under 300 KB). Replace the illustration's file name in `index.html` and in that project's page, and update `width`, `height` and `alt`.
 
-**Add the GSSM-ITC status or website.** Search for `EDIT` in `index.html` and `projects/gssm-itc.html`.
+**Change a project's status or link.** Edit its card in `index.html` and its page in `projects/`.
 
 **Show that you are available.** Search for `OPTIONAL` in `index.html` and remove the comment marks around that line.
 
